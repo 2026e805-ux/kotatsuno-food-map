@@ -1,0 +1,46 @@
+﻿name,category,cuisine_label,opening_hours,address,phone,website,latitude,longitude,straight_distance_m,estimated_walk_distance_m,estimated_walk_minutes,distance_band,access_score,information_count,has_opening_hours,wheelchair,takeaway,outdoor_seating,osm_type,osm_id,osm_url,source_timestamp
+JO-HOUSE,レストラン,カレー / ピザ,"Mo-Sa 11:30-15:00, 17:30-24:00; Su off; PH 17:30-24:00",7 10,+81 76 222 5960,https://news.ap.teacup.com/applet/johouse/msgcate6/archive,36.55401,136.671903,48.0,60.0,0.7,5分以内,96.3,5,True,,,,way,906160721,https://www.openstreetmap.org/way/906160721,2026-07-20T08:42:30Z
+若葉,レストラン,和食 / おでん,Tu-Su 17:00-22:30; Mo off,7 11,+81 76 231 1876,,36.553961,136.671983,56.0,69.0,0.9,5分以内,95.7,4,True,,,,node,8503261767,https://www.openstreetmap.org/node/8503261767,2026-07-20T08:37:27Z
+石引亭よし松,レストラン,麺類 / 和食,"Mo, We-Su 11:00-15:00,17:30-21:00; Tu off",13 29,+81 76 221 1547,,36.55403,136.672371,73.0,92.0,1.1,5分以内,94.3,4,True,,,,way,907271888,https://www.openstreetmap.org/way/907271888,2026-07-20T08:42:30Z
+石引パブリック,カフェ,未登録,"We-Sa 13:00-19:00; Su, Mo off",8 2,+81 76 256 5692,https://www.ishipub.com/,36.553801,136.672166,79.0,99.0,1.2,5分以内,93.8,4,True,,,,node,8493930171,https://www.openstreetmap.org/node/8493930171,2026-07-20T08:39:29Z
+まんぷく食堂,レストラン,和食,,,,https://www.instagram.com/yuuyuu.manpukushokudou,36.555273,136.672156,105.0,131.0,1.6,5分以内,91.8,2,False,,,,way,1524557255,https://www.openstreetmap.org/way/1524557255,2026-07-20T08:42:30Z
+春甚,レストラン,和食,"Mo-Su 11:00-15:00, 17:00-22:00",9 2,+81 76 222 3261,https://harujin.sakura.ne.jp/,36.553387,136.672628,141.0,176.0,2.2,5分以内,89.0,5,True,,,,node,3561110726,https://www.openstreetmap.org/node/3561110726,2026-07-20T08:37:27Z
+etc.link,カフェ,未登録,"Mo,We-Fr 16:00-24:00; Sa-Su,PH 11:00-24:00; Tu,We[1,3,5] off",9 2,+81 90 5684 7294,https://etclink.com/,36.55336,136.672651,144.0,180.0,2.3,5分以内,88.7,4,True,,,,node,3561116704,https://www.openstreetmap.org/node/3561116704,2026-07-20T08:39:29Z
+ストロベリーコーンズ・ナポリの窯,軽食,ピザ,Mo-Su 11:00-22:00,16 42,+81 76 222 8566,,36.553511,136.672894,146.0,183.0,2.3,5分以内,88.6,5,True,,yes,,node,8424868631,https://www.openstreetmap.org/node/8424868631,2026-07-20T08:41:30Z
+りきちゃん,レストラン,お好み焼き,"Mo-Sa 11:30-15:00, 17:00-20:00; Su off",5 5,+81 76 263 9301,,36.556874,136.668578,391.0,489.0,6.1,6-10分,69.5,4,True,,,,way,920697636,https://www.openstreetmap.org/way/920697636,2026-07-20T08:42:30Z
+橘珈琲店,カフェ,コーヒー,"Mo, Th-Su 12:00-19:00; Tu, We off",5 1,+81 76 254 1819,https://ameblo.jp/umacoffee/,36.55711,136.668277,429.0,536.0,6.7,6-10分,66.5,7,True,,no,no,node,8509728323,https://www.openstreetmap.org/node/8509728323,2026-07-20T08:39:29Z
+洋食屋ニューたぬき,レストラン,未登録,,,,,36.54801,136.678193,918.0,1147.0,14.3,11-15分,28.3,0,False,,,,way,302013015,https://www.openstreetmap.org/way/302013015,2026-07-20T08:42:30Z
+ハムアンドゴー,カフェ,未登録,,,,,36.548497,136.68019,1004.0,1255.0,15.7,16-20分,21.6,0,False,,,,node,12550650928,https://www.openstreetmap.org/node/12550650928,2026-07-20T08:39:29Z
+ピザハット,軽食,ピザ,,,,,36.547376,136.679625,1055.0,1319.0,16.5,16-20分,17.6,2,False,,yes,,node,2849794810,https://www.openstreetmap.org/node/2849794810,2026-07-20T08:41:30Z
+ル ミュゼ ドゥ アッシュ KANAZAWA,カフェ,未登録,,,,,36.559942,136.661146,1125.0,1407.0,17.6,16-20分,12.1,0,False,,,,node,4351532015,https://www.openstreetmap.org/node/4351532015,2026-07-20T08:39:29Z
+ことぶき亭,カフェ,未登録,,石川県金沢市兼六町1-24,076-221-2932,https://kenrokuen.or.jp/chamiseKotobuki.html,36.562569,136.663936,1142.0,1428.0,17.8,16-20分,10.8,3,False,,,,way,326345604,https://www.openstreetmap.org/way/326345604,2026-07-20T08:42:30Z
+サイゼリヤ,レストラン,イタリア料理,11:00-02:00,石川県 金沢市 もりの里 221,076-223-2380,https://www.saizeriya.co.jp/restaurant/shop_detail.php?cd=276,36.557218,136.684072,1149.0,1436.0,18.0,16-20分,10.2,5,True,,,,node,6167428155,https://www.openstreetmap.org/node/6167428155,2026-07-20T08:37:27Z
+釜炊きおにぎり みつや,レストラン,未登録,Tu-Su 11:00-15:00,,,,36.557281,136.659189,1162.0,1452.0,18.2,16-20分,9.2,1,True,,,,node,11905698369,https://www.openstreetmap.org/node/11905698369,2026-07-20T08:37:27Z
+はざま,レストラン,未登録,,,,,36.557461,136.658391,1236.0,1545.0,19.3,16-20分,3.4,0,False,,,,node,1428428138,https://www.openstreetmap.org/node/1428428138,2026-07-20T08:37:27Z
+内橋亭,カフェ,未登録,,石川県金沢市兼六町1-22,076-262-1539,http://shofu.pref.ishikawa.jp/shofu/meienki/zukan/cont/0071.html,36.562589,136.662315,1237.0,1546.0,19.3,16-20分,3.4,3,False,,,,way,326528664,https://www.openstreetmap.org/way/326528664,2026-07-20T08:42:30Z
+時雨亭,カフェ,お茶,,,,https://www.pref.ishikawa.jp/siro-niwa/kenrokuen/sigure.html,36.561926,136.661495,1237.0,1546.0,19.3,16-20分,3.4,2,False,,,,way,326079743,https://www.openstreetmap.org/way/326079743,2026-07-20T08:42:30Z
+おあしす,カフェ,未登録,,,,,36.560942,136.659521,1308.0,1635.0,20.4,20分超,0.0,0,False,,,,node,13014821206,https://www.openstreetmap.org/node/13014821206,2026-07-20T08:39:29Z
+三芳庵水亭,レストラン,和食,,,,,36.562722,136.661318,1309.0,1637.0,20.5,20分超,0.0,1,False,,,,way,326348893,https://www.openstreetmap.org/way/326348893,2026-07-20T08:42:30Z
+寄観亭,カフェ,未登録,,石川県金沢市兼六町1-21,076-221-0696,,36.563736,136.662758,1309.0,1636.0,20.5,20分超,0.0,2,False,,,,way,303555004,https://www.openstreetmap.org/way/303555004,2026-07-20T08:42:30Z
+ココス,レストラン,洋食 / 和食,,,,,36.545548,136.68171,1330.0,1663.0,20.8,20分超,0.0,1,False,,,,way,339683400,https://www.openstreetmap.org/way/339683400,2026-07-20T08:42:30Z
+三芳庵,レストラン,和食,,石川県金沢市兼六町1-11,076-221-0127,https://www.miyoshian.net/,36.562969,136.661241,1334.0,1667.0,20.8,20分超,0.0,4,False,,,,way,303553619,https://www.openstreetmap.org/way/303553619,2026-07-20T08:42:30Z
+夕顔亭,カフェ,未登録,,,,http://shofu.pref.ishikawa.jp/shofu/meienki/ochin/yugao/,36.562847,136.661175,1328.0,1660.0,20.8,20分超,0.0,1,False,,,,way,303553796,https://www.openstreetmap.org/way/303553796,2026-07-20T08:42:30Z
+兼六亭,カフェ,未登録,,石川県金沢市兼六町1-20,076-231-4559,https://kenrokutei.com/,36.563524,136.6618,1345.0,1681.0,21.0,20分超,0.0,3,False,,,,way,303553624,https://www.openstreetmap.org/way/303553624,2026-07-20T08:42:30Z
+城山亭,カフェ,和食,,石川県金沢市兼六町1-13,076-221-6848,https://kenrokuen.or.jp/chamiseShiroyamatei.html,36.563361,136.66136,1358.0,1697.0,21.2,20分超,0.0,4,False,,,,way,303553742,https://www.openstreetmap.org/way/303553742,2026-07-20T08:42:30Z
+堤亭,カフェ,未登録,,石川県金沢市兼六町1-15,076-221-2387,http://www.i-and-s.com/tutumitei/main.html,36.563612,136.661581,1365.0,1707.0,21.3,20分超,0.0,3,False,,,,way,303554989,https://www.openstreetmap.org/way/303554989,2026-07-20T08:42:30Z
+清水亭,カフェ,未登録,,石川県金沢市兼六町1-14,076-221-4963,https://kenrokuen.or.jp/chamiseShimizutei.html,36.56347,136.661445,1362.0,1702.0,21.3,20分超,0.0,3,False,,,,way,303553666,https://www.openstreetmap.org/way/303553666,2026-07-20T08:42:30Z
+フュージョン21,レストラン,未登録,10:00-20:00,,,,36.560997,136.658705,1372.0,1715.0,21.4,20分超,0.0,2,True,limited,,,node,6157557123,https://www.openstreetmap.org/node/6157557123,2026-07-20T08:37:27Z
+白鳥,レストラン,未登録,,,,,36.564336,136.662679,1367.0,1708.0,21.4,20分超,0.0,0,False,,,,way,880254594,https://www.openstreetmap.org/way/880254594,2026-07-20T08:42:30Z
+Cafe Vespa,カフェ,未登録,,,,,36.554034,136.656297,1376.0,1720.0,21.5,20分超,0.0,0,False,,,,node,3257745761,https://www.openstreetmap.org/node/3257745761,2026-07-20T08:39:29Z
+万清亭,カフェ,未登録,,石川県金沢市兼六町1-17,076-221-2479,https://kenrokuen.or.jp/chamiseManseitei.html,36.563985,136.661871,1380.0,1725.0,21.6,20分超,0.0,3,False,,,,way,326348865,https://www.openstreetmap.org/way/326348865,2026-07-20T08:42:30Z
+珈琲いしかわ門,カフェ,未登録,Mo-Su 07:30-21:00,3 76,+81 76 223 4209,,36.565581,136.664754,1389.0,1736.0,21.7,20分超,0.0,4,True,,,no,way,881016469,https://www.openstreetmap.org/way/881016469,2026-07-20T08:42:30Z
+蓬莱堂,カフェ,未登録,,石川県金沢市兼六町1-18,076-221-5675,https://kenrokuen.or.jp/chamiseHouraidou.html,36.564115,136.66195,1387.0,1734.0,21.7,20分超,0.0,3,False,,,,way,303715389,https://www.openstreetmap.org/way/303715389,2026-07-20T08:42:30Z
+見城亭,カフェ,未登録,,石川県金沢市兼六町1-19,076-263-7141,http://www.kenrokuen.jp/kenjyotei/index.html,36.564194,136.662038,1389.0,1736.0,21.7,20分超,0.0,3,False,,,,way,303715328,https://www.openstreetmap.org/way/303715328,2026-07-20T08:42:30Z
+Parlour KOFUKU,レストラン,イタリア料理,,,,http://parlour-kofuku.petit.cc/,36.55552,136.655902,1416.0,1770.0,22.1,20分超,0.0,2,False,,,,node,1740055807,https://www.openstreetmap.org/node/1740055807,2026-07-20T08:37:27Z
+ちくは寿司,レストラン,未登録,,,,,36.555437,136.655912,1414.0,1768.0,22.1,20分超,0.0,0,False,,,,node,3199586285,https://www.openstreetmap.org/node/3199586285,2026-07-20T08:37:27Z
+cafe22,カフェ,未登録,,,,,36.55544,136.655809,1423.0,1779.0,22.2,20分超,0.0,0,False,,,,node,3199577333,https://www.openstreetmap.org/node/3199577333,2026-07-20T08:39:29Z
+Sway Coffee Roastery,カフェ,未登録,,,,,36.565181,136.663032,1426.0,1783.0,22.3,20分超,0.0,0,False,,,,way,1360546750,https://www.openstreetmap.org/way/1360546750,2026-07-20T08:42:30Z
+古都美,カフェ,未登録,,,,,36.561528,136.658288,1436.0,1795.0,22.4,20分超,0.0,0,False,,,,node,6393674786,https://www.openstreetmap.org/node/6393674786,2026-07-20T08:39:29Z
+Kururu Cafe,カフェ,未登録,,,,,36.565812,136.663531,1463.0,1829.0,22.9,20分超,0.0,1,False,no,,,node,6157557125,https://www.openstreetmap.org/node/6157557125,2026-07-20T08:39:29Z
+Tomo Café & Cake,カフェ,未登録,,,,,36.56166,136.657778,1482.0,1852.0,23.2,20分超,0.0,1,False,yes,,,node,12550733774,https://www.openstreetmap.org/node/12550733774,2026-07-20T08:39:29Z
+ASCOLTO,レストラン,イタリア料理,,,,,36.56022,136.656528,1501.0,1876.0,23.5,20分超,0.0,1,False,,,,node,13980881391,https://www.openstreetmap.org/node/13980881391,2026-07-20T08:37:27Z
